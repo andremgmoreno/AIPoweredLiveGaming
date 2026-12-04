@@ -1,0 +1,99 @@
+# Unity-generated project state
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+/Build/
+/Builds/
+
+# Unity-generated C# project files
+/Assembly-CSharp.csproj
+/Assembly-CSharp-Editor.csproj
+
+# IDE and operating system state
+/.vs/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# .NET build output (keep all .csproj and .sln files)
+**/bin/
+**/obj/
+
+# Python-generated state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local-only credentials/configuration
+.env
+.env.*
+!.env.example
+/Startup/LocalSecrets.json
+/Startup/*.backup-*
+*.local.json
+*.local.yaml
+*.local.yml
+*.secrets.local
+*.credentials.local
+
+# Local firmware snapshots and archival source/assets (not required by Unity)
+/xiaozhi-esp32-main/
+/xiaozhi-esp32-main.zip
+/Assets/Scripts*.zip
+/Assets/LiveGarden.zip
+/_local_archive/
+
+# Logs and temporary/editor backup files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.orig
+/AI-Powered Live Gaming.sln
+/TTS_Debug/
+/Startup/PATCH_*.ps1
+
+# Local demo video is excluded until its audio is reviewed
+/Documentation/media/live-game-demo.mp4
+
+# Curated portfolio snapshot: exclude local project presentation content
+# This repository publishes source and documentation, not a playable asset bundle.
+/Assets/AIPoweredLiveGaming/Art/
+/Assets/AIPoweredLiveGaming/Art.meta
+/Assets/AIPoweredLiveGaming/Audio/
+/Assets/AIPoweredLiveGaming/Audio.meta
+/Assets/AIPoweredLiveGaming/Prefabs/
+/Assets/AIPoweredLiveGaming/Prefabs.meta
+/Assets/AIPoweredLiveGaming/Resources/
+/Assets/AIPoweredLiveGaming/Resources.meta
+/Assets/Scenes/
+/Assets/Scenes.meta
+/Assets/TextMesh Pro/
+/Assets/TextMesh Pro.meta
+/Assets/AIPoweredLiveGaming/Runtime/**/*.png
+/Assets/AIPoweredLiveGaming/Runtime/**/*.png.meta
+/Assets/AIPoweredLiveGaming/Runtime/**/*.asset
+/Assets/AIPoweredLiveGaming/Runtime/**/*.asset.meta
+/Assets/AIPoweredLiveGaming/Runtime/Environment/LiveGarden/Art/
+/Assets/AIPoweredLiveGaming/Runtime/Environment/LiveGarden/Art.meta
+/Assets/AIPoweredLiveGaming/Runtime/Environment/LiveGarden/Generated/
+/Assets/AIPoweredLiveGaming/Runtime/Environment/LiveGarden/Generated.meta
+/Assets/AIPoweredLiveGaming/Runtime/Speech/Core/
+/Assets/AIPoweredLiveGaming/Runtime/Speech/Core.meta
+/ProjectSettings/*
+!/ProjectSettings/ProjectVersion.txt
+/Startup/*
+!/Startup/LocalSecrets.example.json
+/AIPoweredLiveGaming.sln
+/Documentation/GardenLayout_QuickSetup.txt
+/Documentation/README_Importacao.md
+/Documentation/TikTokLiveBridge_GardenPatch.txt
+**/.vs/
