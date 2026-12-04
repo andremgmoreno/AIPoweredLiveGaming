@@ -6,7 +6,7 @@ I built this project to explore the whole path from an incoming comment to a gam
 
 The public GitHub snapshot is source-focused: it keeps first-party runtime code, bridge source, and documentation, while leaving out scenes, prefabs, and raw imported art and audio. It is a code portfolio, not a playable clone of the Unity project.
 
-![Gameplay preview](Documentation/images/gameplay-demo-preview.png)
+<img src="Documentation/images/gameplay-demo-preview.png" alt="Gameplay preview" width="420" />
 
 *Gameplay captured during a local Unity development session.*
 
